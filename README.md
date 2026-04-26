@@ -1,0 +1,1 @@
+# Tum-duygular-Icin-Melspektrogram-MFCC-Gorsellestirme
